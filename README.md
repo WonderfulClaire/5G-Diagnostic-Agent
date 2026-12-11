@@ -12,6 +12,10 @@
 
 </div>
 
+[![TeleLogs protocol CI](https://github.com/WonderfulClaire/5G-Diagnostic-Agent/actions/workflows/tests.yml/badge.svg)](https://github.com/WonderfulClaire/5G-Diagnostic-Agent/actions/workflows/tests.yml)
+[![Python 3.12](https://img.shields.io/badge/Python-3.12-3776ab?logo=python&logoColor=white)](.github/workflows/tests.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-00b7c7.svg)](LICENSE)
+
 - **按需查询，逐步诊断** — 查询与观察分轮执行，至少观察两个非空视角后再提交。
 - **证据可追溯，成本可计算** — 用内容哈希与 evidence ID 跟踪信息增量，记录工具调用与奖励分解。
 - **训练、审计、评测相连** — 单卡 LoRA-SFT / GRPO、奖励对齐审计和冻结测试对照构成可复核的学习闭环。
@@ -98,4 +102,3 @@ python -m scripts.telelogs.audit_reward_alignment runs/grpo/metrics.jsonl --stri
 [实验协议](docs/EXPERIMENT_PROTOCOL.md) · [Harness generalization](docs/HARNESS_GENERALIZATION.md) · [本次验证记录](reports/release_validation.md) · [代码来源与许可](THIRD_PARTY_NOTICES.md)
 
 仓库不分发受限 TeleLogs 样本、私有日志或模型权重。项目工作集中在 5G 环境、证据协议、奖励和评测适配；通用训练框架的来源见许可说明。
-
