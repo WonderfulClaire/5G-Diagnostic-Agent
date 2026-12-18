@@ -6,6 +6,8 @@
 
 按需查询无线指标、邻区关系、移动性、天线、切换和资源分配信息，形成有证据支持的诊断与修复建议。
 
+**简体中文** · [English](README_EN.md)
+
 [快速开始](#快速开始) · [方法与协议](#方法与协议) · [GPU 训练](#gpu-训练) · [实验结果](#实验结果) · [评测边界](#评测边界)
 
 <img src="docs/assets/project-overview.svg" alt="5G Diagnostic Agent：查询与观察循环、证据追踪、诊断建议，以及 SFT/GRPO、奖励对齐审计和冻结测试评测" width="100%" />
